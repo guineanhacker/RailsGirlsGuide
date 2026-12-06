@@ -1,0 +1,9 @@
+<%= form_with(model: [idea, idea.comments.build]) do |form| %>
+  <div class="mb-3">
+    <%= form.text_field :user_name, placeholder: "Your name", class: "form-control" %>
+  </div>
+  <div class="mb-3">
+    <%= form.text_area :body, placeholder: "Comment message", class: "form-control" %>
+  </div>
+  <%= form.submit class: "btn btn-primary" %>
+<% end %>
